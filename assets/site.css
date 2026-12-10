@@ -150,7 +150,7 @@ h3 { font-size: clamp(1.24rem, 2vw, 1.48rem); line-height: 1.18; letter-spacing:
   box-shadow: inset 0 0 0 .26cqw #87808b7a, .35cqw .45cqw 0 #231d26, 1.8cqw 4cqw 5cqw #24152740, 0 8cqw 12cqw #20122c2a;
 }
 .phone-secondary { top: 5%; left: 3%; width: 46.5%; transform: rotate(-12deg); }
-.phone-primary { right: 4%; bottom: 2%; width: 53%; transform: rotate(8deg); }
+.phone-primary { right: 6%; bottom: -3%; width: 47%; aspect-ratio: 720 / 1500; transform: rotate(8deg); }
 .phone img {
   width: 100%;
   height: 100%;
@@ -177,6 +177,9 @@ h3 { font-size: clamp(1.24rem, 2vw, 1.48rem); line-height: 1.18; letter-spacing:
 .section-copy > :first-child:is(h2) { margin-top: 0; }
 .section-copy > p:not(.eyebrow) { max-width: 34rem; margin-top: 1.15rem; color: var(--muted); font-size: 1.075rem; }
 .section-copy > .text-link { display: inline-block; margin-top: 1rem; }
+.pill-capture { margin-top: 1.25rem; }
+.pill-capture img { width: 9.5rem; height: auto; border-radius: .65rem; }
+.pill-capture figcaption { margin-top: .45rem; color: var(--muted); font-size: .85rem; }
 .centered { max-width: 46rem; margin-inline: auto; text-align: center; }
 .centered .eyebrow { justify-content: center; }
 .centered p:not(.eyebrow) { margin-inline: auto; }
@@ -206,10 +209,13 @@ h3 { font-size: clamp(1.24rem, 2vw, 1.48rem); line-height: 1.18; letter-spacing:
   padding-top: 0;
   background: radial-gradient(ellipse at 0% 100%, var(--hero-cool), transparent 78%), var(--accent-panel);
 }
-.alerts-preview img { transform: translateY(-41%); }
+.alerts-preview img { transform: translateY(-33%); }
 .insights-preview { background: radial-gradient(ellipse at 90% 0%, var(--hero-cool), transparent 90%), var(--accent-panel); }
 
 .widgets-section { padding-top: 0; }
+.widget-capture { width: min(100%, 28rem); margin: 2rem auto 0; text-align: center; }
+.widget-capture img { width: 100%; height: auto; filter: drop-shadow(0 .75rem 1.5rem #21181535); }
+.widget-capture figcaption { margin-top: .65rem; color: var(--muted); font-size: .85rem; }
 .widget-mosaic { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; margin-top: 2.3rem; }
 .widget-tile { min-width: 0; padding: clamp(1.3rem, 3vw, 2.2rem); border: 1px solid var(--line); border-radius: 1.45rem; background: var(--card); }
 .widget-tile p, .privacy-grid p { margin-top: .65rem; color: var(--muted); font-size: 1rem; }
